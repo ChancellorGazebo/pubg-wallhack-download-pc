@@ -23,4 +23,4 @@ When PUBG receives routine updates or major patches, your existing visibility se
 ## Testing with the Trial Key and Paid Access
 
 Before you commit to any long-term options, we strongly encourage you to test the setup using our 7-day trial key first to verify performance on your specific PC hardware. This trial period lets you evaluate the clean visibility settings and fast setup process without any upfront commitment on your part. Once your trial period concludes, you can review our paid access details and subscription tiers to maintain continuous updates for future game patches. Reach out through our primary support channels if you need help activating your key or verifying your account status after purchase.
-                          
+                           
